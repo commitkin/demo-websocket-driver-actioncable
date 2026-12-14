@@ -1,0 +1,6 @@
+Gemfile.lock
+Makefile
+pkg
+tmp
+*.gem
+*.jar
